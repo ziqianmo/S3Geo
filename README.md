@@ -42,7 +42,11 @@ Install the required packages with:
 pip install -r requirements.txt
 ```
 
-## Pretrained Weights
+## Released Model Weights
+
+The trained S³Geo model weights are available on [Google Drive](https://drive.google.com/file/d/1J2suyYKnoUuLMV_XdgFCDWpTc8kz9ivs/view?usp=drive_link). Download the checkpoint and set `checkpoint_start` in the relevant evaluation script to its local path before running evaluation.
+
+## Pretrained Backbone and Teacher Weights
 
 Set `dino_pretrained` and `clip_pretrained` in the corresponding training or evaluation script.
 
