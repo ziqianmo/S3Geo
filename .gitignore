@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# Checkpoints and logs
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.h5
+logs/
+*.log
+
+# Datasets (keep code only)
+data/
+University-Release/
+SUES-200*/
+*.zip
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*~
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
