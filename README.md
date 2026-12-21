@@ -3,10 +3,10 @@
 **Official PyTorch implementation of our ACM Multimedia 2026 paper.**
 
 Ziqian Mo, Hill Zhang, Haosheng Tan, Ling Li, and Jiaheng Wei<br>
-*[S³Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization](https://doi.org/10.1145/3767308.3836314)*<br>
+*[S³Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization](https://dl.acm.org/doi/pdf/10.1145/3767308.3836314)*<br>
 Proceedings of the 34th ACM International Conference on Multimedia (MM '26), 2026.
 
-**[Paper](https://doi.org/10.1145/3767308.3836314) · [Model weights](https://drive.google.com/file/d/1J2suyYKnoUuLMV_XdgFCDWpTc8kz9ivs/view?usp=drive_link) · [Citation](#citation)**
+**[Paper](https://dl.acm.org/doi/pdf/10.1145/3767308.3836314) · [Model weights](https://drive.google.com/file/d/1J2suyYKnoUuLMV_XdgFCDWpTc8kz9ivs/view?usp=drive_link) · [Citation](#citation)**
 
 ## Overview
 
