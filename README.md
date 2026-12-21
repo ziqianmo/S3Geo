@@ -97,13 +97,11 @@ If you use S³Geo in your research, please cite:
 
 ```bibtex
 @inproceedings{mo2026s3geo,
-  title     = {{S3Geo}: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization},
-  author    = {Mo, Ziqian and Zhang, Hill and Tan, Haosheng and Li, Ling and Wei, Jiaheng},
-  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
-  year      = {2026},
-  address   = {Rio de Janeiro, Brazil},
-  publisher = {ACM},
-  doi       = {10.1145/3767308.3836314}
+  title={S3Geo: Structure-Semantic Synergistic Learning for Cross-View Geo-Localization},
+  author={Mo, Ziqian and Zhang, Hill and Tan, Haosheng and Li, Ling and Wei, Jiaheng},
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
+  pages={7786--7795},
+  year={2026}
 }
 ```
 
